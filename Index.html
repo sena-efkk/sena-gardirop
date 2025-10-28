@@ -64,18 +64,31 @@
 
                 <div class="card bg-white shadow-lg mb-3 text-center">
                     <h5 class="card-header">Üst</h5>
-                    <img id="ustImg" class="card-img p-3" src="images/ust1.png" alt="üst">
+                    <div class="card-controls">
+                        <button class="arrow-btn" onclick="degistir('ust', -1)">←</button>
+                        <img id="ustImg" class="card-img p-3" src="images/ust1.png" alt="üst">
+                        <button class="arrow-btn" onclick="degistir('ust', 1)">→</button>
+                    </div>
                 </div>
 
                 <div class="card bg-white shadow-lg mb-3 text-center">
                     <h5 class="card-header">Alt</h5>
-                    <img id="altImg" class="card-img p-3" src="images/alt1.png" alt="alt">
+                    <div class="card-controls">
+                        <button class="arrow-btn" onclick="degistir('alt', -1)">←</button>
+                        <img id="altImg" class="card-img p-3" src="images/alt1.png" alt="alt">
+                        <button class="arrow-btn" onclick="degistir('alt', 1)">→</button>
+                    </div>
                 </div>
 
                 <div class="card bg-white shadow-lg mb-3 text-center">
                     <h5 class="card-header">Ayakkabı</h5>
-                    <img id="ayakkabiImg" class="card-img p-3" src="images/ay1.png" alt="ayakkabı">
+                    <div class="card-controls">
+                        <button class="arrow-btn" onclick="degistir('ayakkabi', -1)">←</button>
+                        <img id="ayakkabiImg" class="card-img p-3" src="images/ay1.png" alt="ayakkabı">
+                        <button class="arrow-btn" onclick="degistir('ayakkabi', 1)">→</button>
+                    </div>
                 </div>
+
 
             </div>
         </div>
