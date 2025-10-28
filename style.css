@@ -1,0 +1,132 @@
+/* Navbar modern stili */
+.modern-navbar {
+    background: rgba(255, 255, 255, 0.95); /* Hafif şeffaf */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Hafif gölge */
+    border-radius: 10px; /* Yuvarlatılmış köşeler */
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+/* Marka ismi */
+.modern-navbar .navbar-brand {
+    font-weight: 600;
+    color: #212529;
+    transition: color 0.3s;
+}
+
+.modern-navbar .navbar-brand:hover {
+    color: #d63384; /* Hoverda renk değişimi */
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.modern-navbar .nav-link {
+    color: #212529;
+    font-weight: 500;
+    margin-left: 15px;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.modern-navbar .nav-link::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #d63384;
+    transition: width 0.3s;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.modern-navbar .nav-link:hover::after {
+    width: 100%; /* Alt çizgi beliriyor */
+}
+
+.modern-navbar .nav-link:hover {
+    color: #d63384;
+}
+
+body {
+    background: #f8f9fa; 
+    font-family: Poppins, sans-serif;
+}
+
+.profile-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #dee2e6;
+}
+
+.card-header {
+    background: #e9ecef;
+    color: #212529;     
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+.palette-box {
+    background: #e9ecef; 
+    width: 130px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.sal-color-box {
+    width: 85px;
+    height: 30px;
+    margin: auto;
+    border-radius: 5px;
+    border: 2px solid #212529; 
+    background: #ffffff;
+}
+
+.table-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+body {
+    background: url("images/dolap-bg4.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: Poppins, sans-serif;
+}
+.profile-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border: 3px solid #000;
+}
+.card-img {
+    height: 150px;
+    object-fit: contain;
+    background: #e9ecef;
+    border-radius: 10px;
+}
+.palette-box {
+    background: #ffffff; 
+    width: 130px;
+    text-align: center;
+}
+.sal-color-box {
+    width: 85px;
+    height: 30px;
+    margin: auto;
+    border-radius: 5px;
+    border: 2px solid black;
+}
+
