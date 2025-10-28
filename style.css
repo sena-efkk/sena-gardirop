@@ -1,13 +1,11 @@
-/* Navbar modern stili */
 .modern-navbar {
-    background: rgba(255, 255, 255, 0.95); /* Hafif şeffaf */
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Hafif gölge */
-    border-radius: 10px; /* Yuvarlatılmış köşeler */
+    background: rgba(255, 255, 255, 0.95); 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+    border-radius: 10px; 
     padding: 0.5rem 1rem;
     transition: all 0.3s ease;
 }
 
-/* Marka ismi */
 .modern-navbar .navbar-brand {
     font-weight: 600;
     color: #212529;
@@ -15,7 +13,7 @@
 }
 
 .modern-navbar .navbar-brand:hover {
-    color: #d63384; /* Hoverda renk değişimi */
+    color: #d63384; 
 }
 html {
     scroll-behavior: smooth;
@@ -42,7 +40,7 @@ html {
 }
 
 .modern-navbar .nav-link:hover::after {
-    width: 100%; /* Alt çizgi beliriyor */
+    width: 100%; 
 }
 
 .modern-navbar .nav-link:hover {
